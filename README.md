@@ -46,7 +46,7 @@ Python-Design/
 **Step 2:** Download or clone this repository.
 
 ```bash
-git clone https://github.com/rajj008/Python-Design.git
+git clone https://github.com/rajj008/Draw-Cartoon-Characters.git
 ```
 
 **Step 3:** Open the project folder.
